@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env*
+
+# Python virtual env
+venv/
+.venv/
+env/
+
+bin/
+lib/
+Lib/
+Scripts/
+Include/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# ML artifacts / outputs
+mlruns/
+data/
+datasets/
+logs/
+outputs/
+
+*.pt
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+
+# OS / IDE
+.vscode/
+.DS_Store
